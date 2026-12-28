@@ -27,5 +27,3 @@ To regenerate the features from the restored archive, remove data/features.npz b
 The results directory includes machine-readable outcome tables and the study-specific prediction or ranking files described in the paper. Fixed seeds and complete parameters are in the scripts. The protocol was written locally before the primary runs, not externally preregistered. The named manuscript is intentionally excluded from this artifact. The manuscript source is supplied separately.
 
 O. Banos, R. Garcia, and A. Saez (2014), MHEALTH, UCI Machine Learning Repository, https://doi.org/10.24432/C5TW22. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Derived features and synthetic donor assignments are analysis transformations; original raw archive is retained.
-
-AI assistance with design, implementation, analysis, and drafting is disclosed in the manuscript. No human verification, ethics approval, clinical readiness, operational incident performance, or new architecture is asserted by this archive.
