@@ -14,7 +14,13 @@ python scripts/make_outputs.py
 
 Run from this archive root. The raw source data are supplied, so the study does not need a network service. Results are written to results/, figures to figures/, and generated LaTeX tables to manuscript/. Existing result files are replaced. No access to private patient records, private incident reports, online models, or user accounts is needed.
 
-For MHEALTH, the supplied features.npz cache avoids raw parsing. To regenerate it from the supplied raw archive, remove data/features.npz before running the experiment. The raw data and derived participant/start-index provenance are included.
+For MHEALTH, the supplied features.npz cache avoids raw parsing. The original raw archive is stored in eight parts in this repository. To restore and verify it offline, run this command from the repository root with Python 3.12:
+
+```bash
+python scripts/restore_data.py
+```
+
+To regenerate the features from the restored archive, remove data/features.npz before running the experiment. The raw data and derived participant/start-index provenance are included.
 
 ## Evidence and scope
 

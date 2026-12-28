@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-10-16",
+  "status": "local analysis specification written before running experiments; not an external preregistration",
+  "study": {
+    "dataset": "UCI MHEALTH",
+    "windows": "128 samples (2.56s), non-overlapping within contiguous constant nonzero-label runs",
+    "split": "leave-one-subject-out",
+    "models": "fixed 200-tree random forests, per-block and concatenated; equal probability fusion",
+    "feature_blocks": [
+      "accelerometry (9 channels)",
+      "gyroscopy (6 channels)",
+      "ECG (2 leads)"
+    ],
+    "stress": "within-test-subject random permutation of gyro windows at 0/25/50/75/100% selected corruption, seeds 0-9; mismatch labels used only in evaluation",
+    "abstention": "accelerometer/gyro argmax agreement, no tuned threshold",
+    "metrics": [
+      "macro F1",
+      "balanced accuracy",
+      "coverage",
+      "accepted error",
+      "mispair detection"
+    ],
+    "uncertainty": "paired subject bootstrap, 2000 replicates",
+    "no_claims": [
+      "real clock drift",
+      "clinical diagnosis",
+      "ECG diagnostic validity",
+      "new fusion architecture"
+    ]
+  },
+  "secondary_analyses": "CyberHunt technique-macro weighting; MMMDA prediction/probability-change diagnostics; Healthcare prior-only control added before final analysis."
+}
